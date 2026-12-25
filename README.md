@@ -9,11 +9,28 @@ Downloads of the SENTIENT IIoT platform for the **SENTIENT Platform Manager**
 | Product | Latest | What it is |
 |---|---|---|
 | SENTIENT | [SENTIENT 4.4.3.28](https://github.com/QuakeString/sentient-release/releases/tag/4.4.3.28) | The platform for Windows and Linux; installed and updated by the Platform Manager. Docker: `quakestring/sentient`. |
-| SENTIENT Platform Manager | [SENTIENT Platform Manager 0.9.30](https://github.com/QuakeString/sentient-release/releases/tag/spm-v0.9.30) | Installs, updates, backs up and manages SENTIENT (Windows installer, also in the [Microsoft Store](https://apps.microsoft.com/detail/9PP6JLZV7S2R); Linux .deb, .rpm, Arch, AppImage and Flatpak packages, and a plain binary). The Flatpak is for managing SENTIENT on other computers (remote management); installing or managing SENTIENT on this same computer needs the .deb, .rpm, AppImage or Arch package. |
+| SENTIENT Platform Manager | [SENTIENT Platform Manager 0.9.31](https://github.com/QuakeString/sentient-release/releases/tag/spm-v0.9.31) | Installs, updates, backs up and manages SENTIENT (Windows installer, also in the [Microsoft Store](https://apps.microsoft.com/detail/9PP6JLZV7S2R); Linux .deb, .rpm, Arch, AppImage and Flatpak packages, and a plain binary). The Flatpak is for managing SENTIENT on other computers (remote management); installing or managing SENTIENT on this same computer needs the .deb, .rpm, AppImage or Arch package. |
 | SENTIENT Gateway | [Sentient Gateway 4.19.1](https://github.com/QuakeString/sentient-release/releases/tag/gateway-4.19.1) | Connects field devices and PLCs to SENTIENT (Windows installer, Linux packages). |
 | SENTIENT mobile app | [SENTIENT mobile app 2.1.0-42](https://github.com/QuakeString/sentient-release/releases/tag/SENTIENT-mobile-app-2.1.0-42) | Android app for SENTIENT dashboards and alarms. |
 
 Every release page lists its files with their SHA-256.
+
+## Which gateway for which SENTIENT
+
+An older gateway connects too, but what the table names does not work with it.
+
+| SENTIENT | Gateway | Needed for |
+|---|---|---|
+| 4.4.3.28 or later | 4.19.1 or later | Vibration waveforms from IO-Link sensors for Asset Health |
+| 4.4.3.27 or later | 4.19.0 or later | IO-Link master connector |
+| 4.4.3.26 or later | 4.18.7 or later | OPC UA: Scan network |
+| 4.4.3.25 or later | 4.18.6 or later | OPC UA: packed values and scheduled method calls |
+| 4.4.1.4 or later | 4.18.2 or later | Deleting a connector removes it from the gateway |
+| 4.4.1.3 or later | 4.18.0 or later | Fanuc CNC (FOCAS) connector |
+| 4.4.1.2 or later | 4.17.0 or later | Serial port list and Modbus device detection |
+| 4.3.0.58 or later | 4.16.0 or later | S7CommPlus |
+| 4.3.0.55 or later | 4.13.3 or later | The gateway it was released with |
+| 4.3.0.54 or later | 4.13.1 or later | The gateway it was released with |
 <!-- downloads:end -->
 
 Each release is tagged with the SENTIENT version (for example `4.3.0.48`) and
