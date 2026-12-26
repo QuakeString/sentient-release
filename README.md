@@ -8,7 +8,7 @@ Downloads of the SENTIENT IIoT platform for the **SENTIENT Platform Manager**
 
 | Product | Latest | What it is |
 |---|---|---|
-| SENTIENT | [SENTIENT 4.4.3.28](https://github.com/QuakeString/sentient-release/releases/tag/4.4.3.28) | The platform for Windows and Linux; installed and updated by the Platform Manager. Docker: `quakestring/sentient`. |
+| SENTIENT | [SENTIENT 4.4.3.29](https://github.com/QuakeString/sentient-release/releases/tag/4.4.3.29) | The platform for Windows and Linux; installed and updated by the Platform Manager. Docker: `quakestring/sentient`. |
 | SENTIENT Platform Manager | [SENTIENT Platform Manager 0.9.32](https://github.com/QuakeString/sentient-release/releases/tag/spm-v0.9.32) | Installs, updates, backs up and manages SENTIENT (Windows installer, also in the [Microsoft Store](https://apps.microsoft.com/detail/9PP6JLZV7S2R); Linux .deb, .rpm, Arch, AppImage and Flatpak packages, and a plain binary). The Flatpak is for managing SENTIENT on other computers (remote management); installing or managing SENTIENT on this same computer needs the .deb, .rpm, AppImage or Arch package. |
 | SENTIENT Gateway | [Sentient Gateway 4.20.0](https://github.com/QuakeString/sentient-release/releases/tag/gateway-4.20.0) | Connects field devices and PLCs to SENTIENT (Windows installer, Linux packages). |
 | SENTIENT mobile app | [SENTIENT mobile app 2.1.0-42](https://github.com/QuakeString/sentient-release/releases/tag/SENTIENT-mobile-app-2.1.0-42) | Android app for SENTIENT dashboards and alarms. |
@@ -21,6 +21,7 @@ An older gateway connects too, but what the table names does not work with it.
 
 | SENTIENT | Gateway | Needed for |
 |---|---|---|
+| 4.4.3.29 or later | 4.20.0 or later | S7CommPlus: PLC alarms, PLC identity and comments, PLCs without TLS |
 | 4.4.3.28 or later | 4.19.1 or later | Vibration waveforms from IO-Link sensors for Asset Health |
 | 4.4.3.27 or later | 4.19.0 or later | IO-Link master connector |
 | 4.4.3.26 or later | 4.18.7 or later | OPC UA: Scan network |
