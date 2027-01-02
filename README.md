@@ -10,7 +10,7 @@ Downloads of the SENTIENT IIoT platform for the **SENTIENT Platform Manager**
 |---|---|---|
 | SENTIENT | [SENTIENT 4.4.3.38](https://github.com/QuakeString/sentient-release/releases/tag/4.4.3.38) | The platform for Windows and Linux; installed and updated by the Platform Manager. Docker: `quakestring/sentient`. |
 | SENTIENT Platform Manager | [SENTIENT Platform Manager 0.9.40](https://github.com/QuakeString/sentient-release/releases/tag/spm-v0.9.40) | Installs, updates, backs up and manages SENTIENT (Windows installer, also in the [Microsoft Store](https://apps.microsoft.com/detail/9PP6JLZV7S2R); Linux .deb, .rpm, Arch, AppImage and Flatpak packages, and a plain binary). The Flatpak is for managing SENTIENT on other computers (remote management); installing or managing SENTIENT on this same computer needs the .deb, .rpm, AppImage or Arch package. |
-| SENTIENT Gateway | [Sentient Gateway 4.23.2](https://github.com/QuakeString/sentient-release/releases/tag/gateway-4.23.2) | Connects field devices and PLCs to SENTIENT (Windows installer, Linux packages). |
+| SENTIENT Gateway | [Sentient Gateway 4.24.0](https://github.com/QuakeString/sentient-release/releases/tag/gateway-4.24.0) | Connects field devices and PLCs to SENTIENT (Windows installer, Linux packages). |
 | SENTIENT mobile app | [SENTIENT mobile app 2.1.0-42](https://github.com/QuakeString/sentient-release/releases/tag/SENTIENT-mobile-app-2.1.0-42) | Android app for SENTIENT dashboards and alarms. |
 
 Every release page lists its files with their SHA-256.
@@ -21,6 +21,7 @@ An older gateway connects too, but what the table names does not work with it.
 
 | SENTIENT | Gateway | Needed for |
 |---|---|---|
+| 4.4.3.39 or later | 4.24.0 or later | ONVIF camera connector |
 | 4.4.3.34 or later | 4.23.0 or later | OPC UA server and Modbus server on the gateway |
 | 4.4.3.31 or later | 4.22.0 or later | MTConnect connector for CNC machine tools |
 | 4.4.3.30 or later | 4.21.0 or later | DNP3: session key limit and SHA-1 switch |
